@@ -1,4 +1,4 @@
-# echonet-lite-kaden-emulator
+# Echonetlite Emulator
 
 [![MIT License](https://img.shields.io/github/license/scottyphillips/echonet-lite-kaden-emulator)](LICENSE)
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/scottyphillips/echonet-lite-kaden-emulator/action.yml)](https://github.com/scottyphillips/echonet-lite-kaden-emulator/actions/workflows/action.yml)
